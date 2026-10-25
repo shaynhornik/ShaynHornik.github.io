@@ -4,98 +4,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shayn Hornik</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        bg: '#111',
-                        code: '#222',
-                    }
-                }
+    <meta name="description" content="Shayn Hornik. Co-founder @ Honey Go Fix It · Voice AI and ServiceTitan integrations.">
+    <meta property="og:title" content="Shayn Hornik">
+    <meta property="og:description" content="Co-founder @ Honey Go Fix It · Voice AI and ServiceTitan integrations">
+    <meta property="og:url" content="https://shaynhornik.github.io/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #111;
+            --text: #d1d5db;
+            --muted: #9ca3af;
+            --heading: #fff;
+            --rule: #262626;
+            --link: #e5e7eb;
+        }
+        @media (prefers-color-scheme: light) {
+            :root {
+                --bg: #fafafa;
+                --text: #374151;
+                --muted: #6b7280;
+                --heading: #111;
+                --rule: #e5e7eb;
+                --link: #111;
             }
         }
-    </script>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+            line-height: 1.65;
+        }
+        main {
+            max-width: 40rem;
+            margin: 0 auto;
+            padding: 6rem 1.5rem 4rem;
+        }
+        h1 {
+            color: var(--heading);
+            font-size: 2.25rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 0 0 0.75rem;
+        }
+        .headline {
+            color: var(--muted);
+            font-size: 1.125rem;
+            margin: 0 0 3.5rem;
+        }
+        h2 {
+            color: var(--heading);
+            font-size: 1rem;
+            font-weight: 600;
+            margin: 0 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--rule);
+        }
+        section { margin-bottom: 3.5rem; }
+        p { margin: 0 0 1rem; }
+        ul.links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            gap: 0.6rem;
+        }
+        ul.links span {
+            display: inline-block;
+            min-width: 7.5rem;
+            color: var(--muted);
+        }
+        a {
+            color: var(--link);
+            text-decoration: underline;
+            text-decoration-color: var(--muted);
+            text-underline-offset: 3px;
+            overflow-wrap: anywhere;
+        }
+        a:hover { text-decoration-color: var(--link); }
+        @media (max-width: 480px) {
+            main { padding: 4rem 1rem 3rem; }
+            h1 { font-size: 1.875rem; }
+            ul.links span { display: block; min-width: 0; }
+        }
+    </style>
 </head>
-<body class="bg-bg text-gray-300 font-sans leading-relaxed">
-
-    <div class="max-w-2xl mx-auto px-6 py-24">
-        
-        <!-- Header -->
-        <header class="mb-20">
-            <h1 class="text-4xl font-bold text-white mb-4">Shayn Hornik</h1>
-            <p class="text-lg text-gray-400 mb-6">
-                Backend Engineer. Bounty Hunter.
-            </p>
-            <div class="font-mono text-sm text-gray-500 bg-code p-4 rounded-lg border border-gray-800">
-                <span class="text-green-400">$</span> whoami<br>
-                > I fix complex systems. <br>
-                > I don't drink coffee. <br>
-                > I prefer APIs to meetings.
-            </div>
+<body>
+    <main>
+        <header>
+            <h1>Shayn Hornik</h1>
+            <p class="headline">Co-founder @ Honey Go Fix It · Voice AI and ServiceTitan integrations</p>
         </header>
 
-        <!-- Projects -->
-        <section class="mb-20">
-            <h2 class="font-bold text-white mb-8 border-b border-gray-800 pb-2">Recent Work</h2>
-            
-            <div class="space-y-10">
-                <div>
-                    <div class="flex justify-between items-baseline mb-2">
-                        <h3 class="text-xl font-semibold text-white"><a href="https://github.com/shaynhornik/api-sentinel" class="hover:underline decoration-gray-500">API Sentinel</a></h3>
-                        <span class="font-mono text-xs text-gray-500">NODE.JS</span>
-                    </div>
-                    <p class="text-gray-400 text-sm">
-                        Production-grade API monitoring. Because PagerDuty is expensive and I like sleeping.
-                    </p>
-                </div>
-
-                <div>
-                    <div class="flex justify-between items-baseline mb-2">
-                        <h3 class="text-xl font-semibold text-white"><a href="https://github.com/Dicklesworthstone/destructive_command_guard/pull/40" class="hover:underline decoration-gray-500">Destructive Command Guard</a></h3>
-                        <span class="font-mono text-xs text-gray-500">RUST</span>
-                    </div>
-                    <p class="text-gray-400 text-sm">
-                        Fixed a GLIBC linking issue for older Linux distros. Static linking (musl) is the only way to live.
-                    </p>
-                </div>
-
-                <div>
-                    <div class="flex justify-between items-baseline mb-2">
-                        <h3 class="text-xl font-semibold text-white"><a href="https://github.com/shaynhornik/service-ops-dashboard" class="hover:underline decoration-gray-500">Operations Dashboard</a></h3>
-                        <span class="font-mono text-xs text-gray-500">FULL STACK</span>
-                    </div>
-                    <p class="text-gray-400 text-sm">
-                        Business intelligence tool. It tracks revenue so I don't have to guess.
-                    </p>
-                </div>
-            </div>
+        <section>
+            <h2>About</h2>
+            <p>I co-founded Honey Go Fix It, a residential plumbing company near Dayton, Ohio, in 2022. I started out in the field as a plumber, and I'm a licensed Ohio plumbing, HVAC and refrigeration contractor.</p>
+            <p>Today I look after the company's technology and finance, and I build the software we run on: our phone system, an AI receptionist that books into ServiceTitan, and an app our technicians use to review their visits. The part I enjoy most is fitting AI into the systems a business already depends on.</p>
+            <p>Languages: Python, Go, C.</p>
         </section>
 
-        <!-- Services -->
-        <section class="mb-20">
-            <h2 class="font-bold text-white mb-6 border-b border-gray-800 pb-2">Hire Me</h2>
-            <p class="mb-6">
-                I accept bounties and contracts for:
-            </p>
-            <ul class="list-disc pl-5 space-y-2 text-sm text-gray-400 mb-8">
-                <li>Fixing bugs your team gave up on.</li>
-                <li>Security patches (before you get hacked).</li>
-                <li>Automating boring workflows.</li>
+        <section>
+            <h2>Links</h2>
+            <ul class="links">
+                <li><span>Portfolio</span><a href="https://github.com/shaynhornik/portfolio">github.com/shaynhornik/portfolio</a></li>
+                <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/shaynhornik">linkedin.com/in/shaynhornik</a></li>
+                <li><span>Website</span><a href="https://shaynhornik.com">shaynhornik.com</a></li>
+                <li><span>Email</span><a href="mailto:shaynhornik@gmail.com">shaynhornik@gmail.com</a></li>
             </ul>
-            <a href="mailto:shaynhornik@gmail.com" class="inline-block bg-white text-black px-6 py-2 font-bold rounded hover:bg-gray-200 transition">Email Me</a>
         </section>
-
-        <footer class="text-center text-xs text-gray-600 font-mono">
-            <p>git push --force life</p>
-        </footer>
-
-    </div>
+    </main>
 </body>
 </html>
